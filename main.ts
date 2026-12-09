@@ -1,4 +1,4 @@
-// One Sentence of Programmer Horror - make.fun entry.
+// One Sentence of Programmer Horror — make.fun entry.
 // The harness runs this program once per grade; it writes one sentence to
 // /output/entry.txt. Nothing else in the sandbox is touched.
 
